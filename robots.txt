@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://premarpitaksharam.github.io/Gully-Sangram-Website/sitemap.xml
